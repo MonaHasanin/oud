@@ -1,0 +1,293 @@
+{
+  "note": "تخطيط داخلي من قائمة المورد؛ ليس ملف استيراد سلة ولا بيانات متجر منشور. الأسعار والصور والروابط غير متاحة.",
+  "categories": [
+    {
+      "id": "oud",
+      "name": "العود الطبيعي"
+    },
+    {
+      "id": "oil",
+      "name": "دهن العود والمخلطات"
+    },
+    {
+      "id": "spray",
+      "name": "المعطرات"
+    },
+    {
+      "id": "burner",
+      "name": "المباخر"
+    },
+    {
+      "id": "gift",
+      "name": "الهدايا والباقات"
+    }
+  ],
+  "products": [
+    {
+      "id": "oud-1",
+      "category": "oud",
+      "name": "عود كلمنتان دبل سوبر",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "خيارات الوزن: الأوقية أو الكيلو (وفق التوريد)"
+    },
+    {
+      "id": "oud-2",
+      "category": "oud",
+      "name": "عود تايقر فيتنامي",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "خيارات الوزن: الأوقية أو الكيلو (وفق التوريد)"
+    },
+    {
+      "id": "oud-3",
+      "category": "oud",
+      "name": "عود دقة موروكي",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "خيارات الوزن: الأوقية أو الكيلو (وفق التوريد)"
+    },
+    {
+      "id": "oud-4",
+      "category": "oud",
+      "name": "عود كينام صيني طبيعي",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "خيارات الوزن: الأوقية أو الكيلو (وفق التوريد)"
+    },
+    {
+      "id": "oud-5",
+      "category": "oud",
+      "name": "عود كلمنتان سوبر",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "خيارات الوزن: الأوقية أو الكيلو (وفق التوريد)"
+    },
+    {
+      "id": "oil-1",
+      "category": "oil",
+      "name": "دهن عود كلاكاس هندي طبيعي",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "بوكس خشبي؛ إمكانية كتابة الاسم أو عبارة"
+    },
+    {
+      "id": "oil-2",
+      "category": "oil",
+      "name": "دهن عود لاوسي طبيعي",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "بوكس خشبي؛ إمكانية كتابة الاسم أو عبارة"
+    },
+    {
+      "id": "oil-3",
+      "category": "oil",
+      "name": "مخلط دهن عود سينس قولد",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "oil-4",
+      "category": "oil",
+      "name": "مخلط دهن عود كمبودي",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "spray-1",
+      "category": "spray",
+      "name": "معطر سينس قولد شفاف",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "شفاف"
+    },
+    {
+      "id": "spray-2",
+      "category": "spray",
+      "name": "معطر فلورا",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "وردي فاتح"
+    },
+    {
+      "id": "spray-3",
+      "category": "spray",
+      "name": "معطر باودر",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "أزرق"
+    },
+    {
+      "id": "spray-4",
+      "category": "spray",
+      "name": "بكج المعطرات",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-1",
+      "category": "burner",
+      "name": "مبخرة الجود",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-2",
+      "category": "burner",
+      "name": "مبخرة سيفين ونخلة خشبي",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-3",
+      "category": "burner",
+      "name": "مبخرة سيفين ونخلة أكريليك",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-4",
+      "category": "burner",
+      "name": "مبخرة السعادة خشبية",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-5",
+      "category": "burner",
+      "name": "مبخرة السعادة أكريليك",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-6",
+      "category": "burner",
+      "name": "مبخرة سينس قولد",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-7",
+      "category": "burner",
+      "name": "مبخرة العلا الأثرية",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-8",
+      "category": "burner",
+      "name": "مبخرة قصر المصمك",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-9",
+      "category": "burner",
+      "name": "مبخرة علم السعودية",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-10",
+      "category": "burner",
+      "name": "مبخرة جبل طويق",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "burner-11",
+      "category": "burner",
+      "name": "مبخرة رمضانية",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null
+    },
+    {
+      "id": "gift-1",
+      "category": "gift",
+      "name": "بوكس فاخر من الخشب",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "دهن عود طبيعي + عود كلمنتان + بوكس خشبي قابل للكتابة"
+    },
+    {
+      "id": "gift-2",
+      "category": "gift",
+      "name": "بكج فلورا",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "معطر فلورا + مسك الرمان + مبخرة وردية بكتابة الاسم"
+    },
+    {
+      "id": "gift-3",
+      "category": "gift",
+      "name": "بكج النخبة",
+      "status": "unverified",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "مبخرة بالاسم فضي وذهبي + دهن كمبودي + مسك + استاند أكريليك"
+    },
+    {
+      "id": "gift-4",
+      "category": "gift",
+      "name": "بكج رمضان الجديد",
+      "status": "under_development",
+      "image": null,
+      "retail_price": null,
+      "product_url": null,
+      "detail": "قيد الإنشاء"
+    }
+  ]
+}

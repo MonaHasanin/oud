@@ -1,0 +1,4 @@
+V2 — Local verification only
+PASS: 15 block registry entries match manifest, manifest local structure, simulated installer with native settings preserved, backup, duplicate install guard.
+PASS: Chromium standalone preview widths 360/390/768/1024/1440/1920, no horizontal overflow, 27 displayed catalog items, search Flora (2), reset (27), favorite filter (1), detail dialog, no page errors.
+NOT TESTED: official Salla engine typecheck/build, manifest validator, actual store integration, checkout, field metrics, Lighthouse, WCAG conformance. The preview is not the deployed theme.
