@@ -1,0 +1,8 @@
+OUD SIGNATURE V3 — local verification
+PASS — actual supplied Raed source integrated (package version 1.0.57)
+PASS — twilight.json at project root; type=react; repository points to MonaHasanin/oud
+PASS — local structural validation: 40 settings, 26 homepage components (15 custom), unique IDs/paths, matching registrations, custom defaults
+PASS — TypeScript/TSX syntax parse (193 files in app/tests, no parser diagnostics)
+PASS — oud.css parsed with PostCSS
+NOT RUN — official Twilight manifest validator, dependency-aware typecheck, Vitest, production build, Salla preview, browser checkout, Lighthouse, approval
+BLOCKER — npm registry DNS EAI_AGAIN; no connected Salla store/session; source is not certified ready for live deployment
